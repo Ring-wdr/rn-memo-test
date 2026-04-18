@@ -71,4 +71,7 @@ export async function bootstrapDatabase() {
   if (!keys.has('requestTimeoutMs')) {
     await db.runAsync(`INSERT INTO settings (key, value) VALUES (?, ?)`, 'requestTimeoutMs', '60000');
   }
+  if (!keys.has('themeMode')) {
+    await db.runAsync(`INSERT INTO settings (key, value) VALUES (?, ?)`, 'themeMode', 'system');
+  }
 }

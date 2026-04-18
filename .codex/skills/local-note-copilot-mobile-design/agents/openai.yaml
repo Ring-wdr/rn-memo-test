@@ -1,0 +1,4 @@
+interface:
+  display_name: "Local Note Copilot Mobile Design"
+  short_description: "Redesign mobile UX, flow, and layout"
+  default_prompt: "Use $local-note-copilot-mobile-design to redesign Local Note Copilot mobile UX, routing, or layout with the repo's design context."

@@ -240,6 +240,7 @@ export async function getSettings(): Promise<AppSettings> {
     llmBaseUrl: map.llmBaseUrl ?? 'http://127.0.0.1:8787',
     llmModel: map.llmModel ?? '',
     requestTimeoutMs: Number.parseInt(map.requestTimeoutMs ?? '60000', 10),
+    themeMode: map.themeMode === 'light' || map.themeMode === 'dark' ? map.themeMode : 'system',
   };
 }
 
@@ -249,6 +250,7 @@ export async function saveSettings(input: AppSettings) {
     llmBaseUrl: input.llmBaseUrl,
     llmModel: input.llmModel,
     requestTimeoutMs: String(input.requestTimeoutMs),
+    themeMode: input.themeMode,
   });
 
   for (const [key, value] of values) {

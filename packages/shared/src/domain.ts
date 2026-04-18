@@ -31,8 +31,11 @@ export interface AiResult {
   createdAt: string;
 }
 
+export type ThemeMode = "light" | "dark" | "system";
+
 export interface AppSettings {
   llmBaseUrl: string;
   llmModel: string;
   requestTimeoutMs: number;
+  themeMode: ThemeMode;
 }

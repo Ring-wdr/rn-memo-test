@@ -22,6 +22,12 @@ This repo is a workspace for a local-first mobile note prototype.
 - Run server: `npm run dev:server`
 - Run mobile: `npm run dev:mobile`
 
+## Skill Maintenance
+
+- Use `skill-creator` at `$CODEX_HOME/skills/.system/skill-creator/SKILL.md` before changing any repo-local skill in `.codex/skills` when `CODEX_HOME` is set; otherwise use `~/.codex/skills/.system/skill-creator/SKILL.md`.
+- Use `skill-creator` at `$CODEX_HOME/skills/.system/skill-creator/SKILL.md` before changing skill-trigger guidance in `AGENTS.md` when `CODEX_HOME` is set; otherwise use `~/.codex/skills/.system/skill-creator/SKILL.md`.
+- Treat changes to skill descriptions, trigger rules, workflow instructions, validation steps, or other content that affects how a skill-governed task is executed as skill updates, not ordinary doc edits.
+
 ## Skill Triggers
 
 Use `.codex/skills/local-note-copilot-mobile-ui` when the request is about:
@@ -30,6 +36,15 @@ Use `.codex/skills/local-note-copilot-mobile-ui` when the request is about:
 - navigation, layout, theming, spacing, styling
 - note list, note editor, history, settings UI
 - components in `apps/mobile/src/app`, `apps/mobile/src/components`, `apps/mobile/src/constants/ui.ts`
+- small or straightforward UI fixes that do not require a broader design rethink
+
+Use `.codex/skills/local-note-copilot-mobile-design` when the request is about:
+
+- redesigning mobile UX, router flow, layout hierarchy, or visual language
+- rethinking navigation, information architecture, screen composition, or broader product feel
+- requests that explicitly mention `$impeccable`
+- design-heavy changes in `apps/mobile/src/app`, `apps/mobile/src/components`, `apps/mobile/src/constants/ui.ts`
+- consult the skill itself for the detailed design-change workflow and delivery rules
 
 Use `.codex/skills/local-note-copilot-mobile-data` when the request is about:
 
