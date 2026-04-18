@@ -1,0 +1,4 @@
+interface:
+  display_name: "Local Note Copilot Mobile Data"
+  short_description: "Help with SQLite persistence and mobile data flow"
+  default_prompt: "Use $local-note-copilot-mobile-data to change SQLite or mobile data flow in this repo."

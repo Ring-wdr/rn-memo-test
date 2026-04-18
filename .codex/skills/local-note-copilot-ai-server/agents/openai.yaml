@@ -1,0 +1,4 @@
+interface:
+  display_name: "Local Note Copilot AI Server"
+  short_description: "Help with Fastify, Ollama, and AI route changes"
+  default_prompt: "Use $local-note-copilot-ai-server to update the Fastify and Ollama server in this repo."

@@ -1,0 +1,10 @@
+node_modules
+dist
+.expo
+.DS_Store
+npm-debug.log*
+tmp-server*.log
+apps/mobile/node_modules
+apps/mobile/package-lock.json
+apps/local-ai-server/node_modules
+packages/shared/node_modules

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Local Note Copilot Workspace"
+  short_description: "Help with shared types, scripts, and repo workflow"
+  default_prompt: "Use $local-note-copilot-workspace to work on shared types or repo-level setup."

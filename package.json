@@ -1,0 +1,19 @@
+{
+  "name": "local-note-copilot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local-first mobile note copilot prototype powered by Expo and Ollama",
+  "scripts": {
+    "dev:mobile": "npm run start --workspace @local-note-copilot/mobile",
+    "dev:server": "npm run dev --workspace @local-note-copilot/local-ai-server",
+    "build:server": "npm run build:ts --workspace @local-note-copilot/local-ai-server",
+    "typecheck:mobile": "npx tsc -p apps/mobile/tsconfig.json --noEmit"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Local Note Copilot Mobile UI"
+  short_description: "Help with Expo mobile UI screens and navigation"
+  default_prompt: "Use $local-note-copilot-mobile-ui to update the Expo mobile UI for this repo."
